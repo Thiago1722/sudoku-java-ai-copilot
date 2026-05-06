@@ -1,0 +1,11 @@
+# Ignorar arquivos compilados
+bin/
+
+# Ignorar arquivos de IDE
+.vscode/
+.idea/
+*.iml
+
+# Ignorar arquivos de SO
+.DS_Store
+Thumbs.db
